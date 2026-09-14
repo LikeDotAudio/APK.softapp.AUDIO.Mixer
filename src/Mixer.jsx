@@ -41,6 +41,7 @@ const Mixer = () => {
     const [samplerPad, setSamplerPad] = React.useState(null);
     const [drivePad, setDrivePad] = React.useState(null);
     const [compPad, setCompPad] = React.useState(null);
+    const [arpPad, setArpPad] = React.useState(null);
     const [varcUnit, setVarcUnit] = React.useState(null);
     const [tapeUnit, setTapeUnit] = React.useState(null);
     const [chorusUnit, setChorusUnit] = React.useState(null);
@@ -515,6 +516,30 @@ const Mixer = () => {
                                     }}
                                 >
                                     SAMPLER{sChop ? ' ✂' : ''}
+                                </button>
+                            );
+                        })()}
+
+                        {/* Arpeggiator & Note Generator for this channel */}
+                        {(() => {
+                            const aState = window.oaGetArpState ? window.oaGetArpState(i) : null;
+                            const aOn = aState && aState.enabled;
+                            const aOpen = arpPad === i;
+                            const aColor = '#ffab40';
+                            return (
+                                <button
+                                    onClick={() => { setSynthPad(null); setDrivePad(null); setCompPad(null); setSamplerPad(null); setEqPad(null); setGatePad(null); setArpPad(aOpen ? null : i); }}
+                                    title={`${track.name || 'Track'} — Arpeggiator & Note Generator${aOn ? ' (Active)' : ''}`}
+                                    style={{
+                                        width: '100%', padding: '3px 0', textAlign: 'center', borderRadius: '4px',
+                                        border: `1px solid ${aOpen || aOn ? aColor : '#444b57'}`,
+                                        background: aOpen ? '#3e2723' : (aOn ? '#2e1c14' : '#2a2f38'),
+                                        color: aOpen || aOn ? aColor : '#9aa3ae',
+                                        cursor: 'pointer', fontSize: '9px', fontWeight: '700', letterSpacing: '.5px',
+                                        marginBottom: '4px'
+                                    }}
+                                >
+                                    ARP{aOn ? ' ●' : ''}
                                 </button>
                             );
                         })()}
@@ -1043,6 +1068,15 @@ const Mixer = () => {
 
             {chorusUnit != null && window.ChorusEditor && ReactDOM.createPortal(
                 <window.ChorusEditor u={chorusUnit} onClose={() => setChorusUnit(null)} />,
+                document.body
+            )}
+
+            {arpPad != null && window.ArpEditor && ReactDOM.createPortal(
+                <window.ArpEditor
+                    idx={arpPad}
+                    name={(tracks[arpPad] && tracks[arpPad].name) || `Track ${arpPad + 1}`}
+                    onClose={() => setArpPad(null)}
+                />,
                 document.body
             )}
         </div>
