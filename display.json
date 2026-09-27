@@ -9,5 +9,5 @@
   "description": "EVENT: AUDIO CONSOLE MIXER \u2014 channel strips, SVG faders, Galaxy knobs, pan/solo/mute routing & main master bus controls.",
   "topic": "APK.audio/Gui/Display/Mixer",
   "autostart": false,
-  "app": "APK:Softapps/AUDIO.Mixer/index.html"
+  "app": "APK:Softapps/AUDIO/AUDIO.Mixer/index.html"
 }
