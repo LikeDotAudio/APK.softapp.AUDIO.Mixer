@@ -68,4 +68,4 @@ What this repo actually does, and where:
 4. **Colour comes from the theme accent, not a fixed palette.** The strip colours are tints and shades of `var(--accent)`, so a theme change recolours the rack. Where: the `PALETTE` constant in `AUDIO.Sampler/libControl/Mixer/Mixer.jsx`. A property of the Sampler's code, not of this repo.
 
 Where the doctrine in `Documentation/🏛Philosophy/Soft Apps/` says otherwise, the code above is what
-runs; the differences are listed in `Documentation/Issues/KNOWN_ISSUES.md`.
+runs; the differences are listed in `Documentation/🔍Audits/KNOWN_ISSUES.md`.
