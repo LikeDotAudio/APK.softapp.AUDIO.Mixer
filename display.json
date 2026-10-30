@@ -1,5 +1,5 @@
 {
-  "id": "Mixer",
+  "id": "AudioMixer",
   "name": "Audio Console Mixer",
   "icon": "\ud83c\udf9b\ufe0f",
   "group": "Pipeline",
@@ -7,7 +7,7 @@
   "kind": "web",
   "class": "execution",
   "description": "EVENT: AUDIO CONSOLE MIXER \u2014 channel strips, SVG faders, Galaxy knobs, pan/solo/mute routing & main master bus controls.",
-  "topic": "APK.audio/Gui/Display/Mixer",
+  "topic": "APK.audio/Gui/Display/AudioMixer",
   "autostart": false,
   "app": "APK:Softapps/AUDIO/AUDIO.Mixer/index.html"
 }
