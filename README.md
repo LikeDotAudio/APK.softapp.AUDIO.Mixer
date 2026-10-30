@@ -17,7 +17,7 @@ This repository is a standalone git repo, registered as a submodule of the APK.a
 `PODS/POD.THIN/Softapps/AUDIO/AUDIO.Mixer`. It holds three things:
 
 * `index.html` — `Mixer.Like.Audio — Audio Console Mixer`: a header and an empty `#app-viewport`. No script, no network, no MQTT.
-* `display.json` — how the app files itself in the menu (`id` `Mixer`, group `Pipeline`,
+* `display.json` — how the app files itself in the menu (`id` `AudioMixer`, group `Pipeline`,
   subGroup `01 · Event`).
 * `Documentation/` — these notes.
 
@@ -69,6 +69,9 @@ What this repo actually does, and where:
 
 Where the doctrine in `Documentation/🏛Philosophy/Soft Apps/` says otherwise, the code above is what
 runs; the differences are listed in `Documentation/🔍Audits/KNOWN_ISSUES.md`.
+
+## 📚 Documentation
+The wiki: [`Documentation/README.md`](Documentation/README.md) — principles, architecture, delivery, audits.
 
 <!-- wiki:smoke -->
 **Smoke test** — ❌ FAIL 1/2 since 2026-10-30 12:51 EDT — [results](Documentation/%F0%9F%A7%A9Manual%20and%20Artifacts/SMOKE.md)
