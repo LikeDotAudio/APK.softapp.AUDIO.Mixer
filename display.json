@@ -3,6 +3,6 @@
   "icon": "🎛️",
   "group": "Pipeline",
   "subGroup": "01 · Event",
-  "description": "EVENT: AUDIO CONSOLE MIXER — a pointer: this tile opens AUDIO.Sampler, the home of the channel-strip mixer (look for the mixer panel, one strip per pad). Nothing is built in this repo.",
-  "app": "APK:Softapps/AUDIO/AUDIO.Sampler/index.html"
+  "description": "EVENT: AUDIO CONSOLE MIXER — a pointer: this tile opens AUDIO.Sampler, the home of the channel-strip mixer (it opens on #/mixer). Nothing is built in this repo.",
+  "app": "APK:Softapps/AUDIO/AUDIO.Sampler/index.html#/mixer"
 }

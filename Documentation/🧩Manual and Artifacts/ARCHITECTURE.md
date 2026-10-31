@@ -3,7 +3,7 @@
 How to use this entry, and how it works.
 
 ## Using it
-* **Open it**: the Launch Pad tile *Audio Console Mixer*. It opens AUDIO.Sampler (`APK:Softapps/AUDIO/AUDIO.Sampler/index.html`) in a window; inside it, look for the mixer panel, one strip per pad.
+* **Open it**: the Launch Pad tile *Audio Console Mixer*. It opens AUDIO.Sampler at its deep link `APK:Softapps/AUDIO/AUDIO.Sampler/index.html#/mixer`, on that view.
 * **To change the tile**: edit `display.json`, then regenerate the snapshot
   (`python3 PODS/POD.THIN/WEB.Frontend-Assets/.apk.scripts/build_os_manifests.py`).
 * **To change the channel-strip mixer**: work in AUDIO.Sampler (`libControl/Mixer/`) and run its `./build.sh`.
@@ -12,7 +12,7 @@ How to use this entry, and how it works.
 
 | File | What it is | Read by |
 |---|---|---|
-| `display.json` | `name`, `icon`, `group`, `subGroup`, `description`, and `app` — the Sampler's page as a portal path | `walk_project()` → `place_app()` in `PODS/POD.THIN/WEB.OsApi/SRC/server.py` |
+| `display.json` | `name`, `icon`, `group`, `subGroup`, `description`, and `app` — the Sampler's page as a portal path plus the deep link `#/mixer` | `walk_project()` → `place_app()` in `PODS/POD.THIN/WEB.OsApi/SRC/server.py` |
 | `README.md` | The front door | people |
 | `Documentation/` | This wiki | — |
 
@@ -37,7 +37,7 @@ for root in m.project_apps()['roots']: walk(root)
 EOF
 ```
 
-It must print one node with `"tech": "folder"` and `"app": "APK:Softapps/AUDIO/AUDIO.Sampler/index.html"`, and
+It must print one node with `"tech": "folder"` and `"app": "APK:Softapps/AUDIO/AUDIO.Sampler/index.html#/mixer"`, and
 `PODS/POD.THIN/Softapps/AUDIO/AUDIO.Sampler/index.html` must exist.
 
 ## History that explains the shape
