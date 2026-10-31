@@ -1,6 +1,6 @@
 # 🛣Roadmap — AUDIO.Mixer
 
-Plans are not kept here: every plan is a card in the APK.audio monorepo's `Documentation/🛣Roadmap/roadmap.htm`.
+Nothing to do is kept here: every roadmap item lives in the APK.audio monorepo's `Documentation/🛣Roadmap/roadmap.htm`.
 
 ← [Wiki home](../README.md)
 
@@ -8,5 +8,5 @@ Plans are not kept here: every plan is a card in the APK.audio monorepo's `Docum
 | Page | What |
 |---|---|
 | [IMPROVEMENTS.md](IMPROVEMENTS.md) | 🛣 Improvements — AUDIO.Mixer (from the 2026-10-30 architecture audit) |
-| [ROADMAP.md](ROADMAP.md) | Roadmap & Development Plans — AUDIO.Mixer |
+| [ROADMAP.md](ROADMAP.md) | Roadmap — AUDIO.Mixer |
 <!-- /wiki:index -->
