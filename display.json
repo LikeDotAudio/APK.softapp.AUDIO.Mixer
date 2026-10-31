@@ -1,14 +1,8 @@
 {
-  "id": "AudioMixer",
   "name": "Audio Console Mixer",
   "icon": "🎛️",
   "group": "Pipeline",
   "subGroup": "01 · Event",
-  "kind": "web",
-  "class": "execution",
-  "description": "EVENT: AUDIO CONSOLE MIXER — PLACEHOLDER: no interface or engine in this repo yet, and its page says so. The channel-strip mixer runs today inside AUDIO.Sampler (AUDIO.Sampler/libControl/Mixer/Mixer.jsx).",
-  "autostart": false,
-  "app": "APK:Softapps/AUDIO/AUDIO.Mixer/index.html",
-  "entry": "index.html",
-  "tech": "web"
+  "description": "EVENT: AUDIO CONSOLE MIXER — a pointer: this tile opens AUDIO.Sampler, the home of the channel-strip mixer (look for the mixer panel, one strip per pad). Nothing is built in this repo.",
+  "app": "APK:Softapps/AUDIO/AUDIO.Sampler/index.html"
 }
