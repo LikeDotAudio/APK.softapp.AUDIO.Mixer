@@ -5,7 +5,7 @@ How to use this entry, and how it works.
 ## Using it
 * **Open it**: the Launch Pad tile *Audio Console Mixer*. It opens AUDIO.Sampler at its deep link `APK:Softapps/AUDIO/AUDIO.Sampler/index.html#/mixer`, on that view.
 * **To change the tile**: edit `display.json`, then regenerate the snapshot
-  (`python3 PODS/POD.THIN/WEB.Frontend-Assets/.apk.scripts/build_os_manifests.py`).
+  (`python3 PODS/POD.THIN/WEB.OsApi/SRC/build_os_manifests.py`).
 * **To change the channel-strip mixer**: work in AUDIO.Sampler (`libControl/Mixer/`) and run its `./build.sh`.
 
 ## What is in this repository

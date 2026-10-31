@@ -24,7 +24,7 @@ restoring it, or building a real page here, is a matter of adding `index.html` a
 ## Change it
 * **The tile**: edit `display.json`. The walker reads `name`, `icon`, `description`, `group`, `subGroup`, `stage` and `app`;
   nothing else is written there. Then regenerate the Launch Pad snapshot
-  (`python3 PODS/POD.THIN/WEB.Frontend-Assets/.apk.scripts/build_os_manifests.py`; `--check` reports drift without writing).
+  (`python3 PODS/POD.THIN/WEB.OsApi/SRC/build_os_manifests.py`; `--check` reports drift without writing).
 * **The channel-strip mixer**: edit `AUDIO.Sampler/libControl/Mixer/` and run that repo's `./build.sh` (its tests gate the build).
 * **Bus, ports, config**: none. Nothing here publishes, subscribes, listens or reads a config file.
 
